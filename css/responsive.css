@@ -1,0 +1,7 @@
+@media(max-width:760px){
+  .container{padding:28px 15px 45px}.topbar{padding:0 15px}.brand small{display:none}
+  h1{font-size:32px}.hero p{font-size:16px}.section-grid{grid-template-columns:1fr}
+  .section-card{padding:21px}.exam-head{align-items:flex-start;gap:12px}.exam-head h1{font-size:28px}
+  .question-card{padding:20px}.question-card>h2{font-size:20px}.option{padding:14px}
+  .result-card{margin:20px auto;padding:28px 20px}.big-score{font-size:42px}.result-actions{flex-direction:column}
+}
