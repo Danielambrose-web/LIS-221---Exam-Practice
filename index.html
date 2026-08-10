@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LIS 221 Organization of Knowledge practice examination">
+  <title>LIS 221 — Organization of Knowledge</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">LIS</span>
+      <div>
+        <strong>LIS 221</strong>
+        <small>Organization of Knowledge</small>
+      </div>
+    </div>
+    <button id="homeBtn" class="ghost-btn hidden" type="button">Home</button>
+  </header>
+
+  <main class="container">
+    <section id="homePage" class="page">
+      <div class="hero">
+        <span class="eyebrow">LEVEL 200 • PRACTICE EXAM</span>
+        <h1>Organization of Knowledge</h1>
+        <p>Practice descriptive cataloguing, subject cataloguing, library catalogues, shelf lists, call numbers and related concepts.</p>
+      </div>
+
+      <div class="section-grid">
+        <article class="section-card">
+          <div class="card-number">A</div>
+          <div>
+            <h2>Section A — CBT</h2>
+            <p>35 university-standard multiple-choice questions with immediate feedback and explanations.</p>
+            <button class="primary-btn" id="startA" type="button">Start Section A</button>
+          </div>
+        </article>
+
+        <article class="section-card">
+          <div class="card-number">B</div>
+          <div>
+            <h2>Section B — Theory</h2>
+            <p>12 strong theory questions with model answers and key marking points.</p>
+            <button class="primary-btn" id="startB" type="button">Start Section B</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="study-note">
+        <strong>Study mode:</strong> Section A tells you immediately whether your answer is correct. Section B lets you attempt the question first, then reveal a model answer.
+      </div>
+    </section>
+
+    <section id="sectionAPage" class="page hidden">
+      <div class="exam-head">
+        <div>
+          <span class="eyebrow">SECTION A</span>
+          <h1>Computer-Based Test</h1>
+        </div>
+        <div id="aScore" class="score-pill">Score: 0</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="aProgressText">Question 1 of 35</span><span id="aPercent">0%</span></div>
+        <div class="progress"><div id="aProgressBar"></div></div>
+      </div>
+
+      <article class="question-card">
+        <div class="question-number" id="aQuestionNumber">Question 1</div>
+        <h2 id="aQuestion"></h2>
+        <div id="aOptions" class="options"></div>
+
+        <div id="aFeedback" class="feedback hidden">
+          <div id="aResultTitle" class="result-title"></div>
+          <p><strong>Correct answer:</strong> <span id="aCorrectAnswer"></span></p>
+          <p id="aExplanation"></p>
+        </div>
+
+        <button id="aSubmit" class="primary-btn full-btn" type="button">Submit Answer</button>
+        <button id="aNext" class="primary-btn full-btn hidden" type="button">Next Question →</button>
+      </article>
+    </section>
+
+    <section id="sectionBPage" class="page hidden">
+      <div class="exam-head">
+        <div>
+          <span class="eyebrow">SECTION B</span>
+          <h1>Theory Practice</h1>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="bProgressText">Question 1 of 12</span><span id="bPercent">0%</span></div>
+        <div class="progress"><div id="bProgressBar"></div></div>
+      </div>
+
+      <article class="question-card theory-card">
+        <div class="question-number" id="bQuestionNumber">Question 1</div>
+        <h2 id="bQuestion"></h2>
+
+        <div id="bAnswer" class="model-answer hidden">
+          <h3>Model Answer</h3>
+          <p id="bAnswerText"></p>
+          <h3>Key marking points</h3>
+          <ul id="bKeyPoints"></ul>
+        </div>
+
+        <button id="bReveal" class="primary-btn full-btn" type="button">View Correct Answer</button>
+        <button id="bNext" class="primary-btn full-btn hidden" type="button">Next Question →</button>
+      </article>
+    </section>
+
+    <section id="resultPage" class="page hidden">
+      <div class="result-card">
+        <span class="eyebrow">SECTION A COMPLETE</span>
+        <h1>Practice Complete 🎓</h1>
+        <div class="big-score" id="finalScore">0 / 35</div>
+        <div class="percentage" id="finalPercentage">0%</div>
+        <div class="result-stats">
+          <div><strong id="finalCorrect">0</strong><span>Correct</span></div>
+          <div><strong id="finalWrong">0</strong><span>Wrong</span></div>
+          <div><strong id="finalTotal">35</strong><span>Total</span></div>
+        </div>
+        <div class="result-actions">
+          <button id="reviewBtn" class="secondary-btn" type="button">Review Answers</button>
+          <button id="restartBtn" class="primary-btn" type="button">Practice Again</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviewPage" class="page hidden">
+      <div class="exam-head">
+        <div>
+          <span class="eyebrow">REVIEW</span>
+          <h1>Section A Answers</h1>
+        </div>
+      </div>
+      <div id="reviewList" class="review-list"></div>
+      <button id="reviewHomeBtn" class="secondary-btn full-btn" type="button">Back to Home</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>LIS 221 • Organization of Knowledge • Level 200 Practice</p>
+  </footer>
+
+  <script src="js/questions.js"></script>
+  <script src="js/sectionA.js"></script>
+  <script src="js/sectionB.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
